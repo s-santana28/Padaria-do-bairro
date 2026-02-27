@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+:root{
+    /* seletor de variáveis */
+    /* serve como um banco de dados: cores, fontes, medidas px (espaçamento/tamanhos/etc) */
+    --cor-background: #e7a759;
+    --cor-bordas: #d7b017;
+    --cor-header: #2F1B14;
+    --cor-nav: #F5F5DC
+
+;
+    /* menu de navegação */
+    --cor-titulo: #ffffff;
+    --cor-texto: #000000;
+    /* h1 */
+}
+
+body{
+    background-color: var(--cor-background);
+    padding: 40px;
+}
+
+form{
+    background-color: var(--cor-nav);
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 800px;
+    margin: auto;
+}
+
+fieldset{
+    border: 3px solid var(--cor-background);
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+legend{
+    font-weight: 18px;
+    padding: 0 10px;
+    color: var(--cor-background);
+}
+
+.grupo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+label{
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#assunto{
+    border: 1px solid var(--cor-background);
+}
+
+h1{
+    padding: 5px;
+    border-radius: 6px;
+    background-color: var(--cor-header);
+    color: var(--cor-titulo);
+}
+
+input{
+    padding: 10px;
+    border-radius: 1%;
+    border: 1px solid var(--cor-background);
+}
+
+input:focus{
+    outline: none;
+    border-color: var(--cor-background);
+    box-shadow: var(--cor-background);
+}
+
+
+
+#mensagem{
+    border: 1px solid var(--cor-background);
+}
+
+select,textarea{
+    padding: 10px;
+    transition: 0.7s;
+}
+select:focus, textarea:focus{
+    outline:none;
+    box-shadow: var(--cor-texto);
+}
+
+
+button{
+    background-color: var(--cor-background);
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 10px;
+}
+button:hover{
+    background-color: var(--cor-header);
+    transform: scale(1.05);
+}
+button:active{
+    transform: scale(0.95);
+}
+

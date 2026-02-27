@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="Pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Solar</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="body">
+    
+    <header id="cabecalho-principal" class="header">
+        <div class="header-slogan">
+           
+        <p id="slog">Sua padaria do bairro desde o nascer do sol.</p></div>
+        
+       <div class="header-titulo"><h1>Padaria Solar</h1></div>
+        
+        
+        <nav class="header-nav">
+            <a href="./cadastro.html">Cadastro</a>
+            
+            <a href="./Contato.html">Contato</a>
+            
+            <a href="./feedback.html">Feedback</a>
+            
+            <a href="./pedidos.html">Pedidos</a>
+        </nav>
+    </header>
+    <section class="hero">
+    <div class="hero-overlay">
+        <h2>O sabor que ilumina seu dia ☀️</h2>
+        <p>Pães artesanais fresquinhos todos os dias.</p>
+        <button class="btn-comprar">Ver Produtos</button>
+    </div>
+</section>
+    <div class="container">
+    <main>
+        
+        <section id="sobre">
+            <h2>Sobre nós</h2>
+            <p>
+                Tudo começou em 1995, com um raio de sol e a coragem de dona Clara. Num pequeno espaço de esquina, ela transformou farinha, água e dedicação em esperança.     
+            </p>
+            <p>
+             O aroma do pão fresco do antigo forno conquistou o bairro, mas foi o calor humano que fez a Padaria Solar crescer. Mais que uma padaria, tornou-se um ponto de encontro, onde cada pão carrega o cuidado de quem o faz.   
+            </p>
+            <p>Hoje, o sol ainda ilumina a mesma esquina. O forno é maior, mas a essência é a mesma: alimentar o corpo e aquecer a alma, uma fornada de cada vez. Porque as melhores histórias, como o pão, são simples, genuínas e compartilhadas.
+            </p>
+            
+            
+        </section>
+
+        <section id="produt">
+            <h2>Nossos Produtos</h2>
+            <ul class="lista-produtos">
+                <li class="produto">
+                    Pão do Sol
+                <span class="badge novo">Novo</span>
+                </li>
+                
+                <li class="produto">
+                    Rosca da Esquina
+                <span class="badge promo">Promoção</span>
+                </li>
+                
+                <li class="produto">Biscoitos Luz da Tarde</li>
+                <li class="produto">Torta Clara</li>
+                <li class="produto">Sonho de Mel</li>
+            </ul>
+
+            <div class="acoes-produtos">
+                <button class="btn-comprar">Comprar</button>
+                <button class="btn-info">Saiba Mais</button>
+            </div>
+
+        </section>
+
+        
+        <section class="tabelinha">
+        <h2>Tabela de Preços</h2>    
+            <table>
+                <thead>
+                    <tr>
+                        <th><strong>Categoria</strong></th>
+                        <th><strong>Produto</strong></th>
+                        <th><strong>Descrição</strong></th>
+                        <th><strong>Preço</strong></th>
+                        <th><strong>Adicionar</strong></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td>Pães</td>
+                    <td>Pão do Sol</td>
+                    <td>Pão francês classico da casa, feito com um toque de mel na massa.</td>
+                    <td>R$ 0,75/und</td>
+                    <td><button onclick="adicionarCarrinho('Pão do Sol')" class="btn-add"><i class="fa fa-cart-plus"></i>
+            Adicionar</td>
+                    
+                    </tr>
+                    <tr>
+
+                    <td>Doces</td>
+                    <td>Rosca da Esquina</td>
+                    <td>Uma rosca doce e fofinha, polvilhada com açúcar e canela.</td>
+                    <td>R$ 1,99/und</td>
+                    <td><button onclick="adicionarCarrinho('Rosca da Esquina')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+
+                    </tr>
+                    <tr>
+
+                    <td>Salgados</td>
+                    <td>Biscoitos Luz da Tarde</td>
+                    <td>Biscoitos amanteigados e levemente salgados, em formato de pequenos sóis.</td>
+                    <td>R$ 0,95/und</td>
+                    <td><button onclick="adicionarCarrinho('Biscoitos Luz da Tarde')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+
+                    </tr>
+                    <tr>
+
+                    <td>Salgados</td>
+                    <td>Torta Clara</td>
+                    <td>Uma torta salgada versátil, que muda o recheio conforme o dia e a estação (frango com palmito, legumes assados, espinafre com ricota).</td>
+                    <td>R$ 4,00/pdç</td>
+                    <td><button onclick="adicionarCarrinho('Torta Clara')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+                    
+                    </tr>
+                    <tr>
+                    
+                    <td>Doces</td>
+                    <td>Sonho de Mel</td>
+                    <td>O sonho tradicional, mas recheado com um creme de baunilha caseiro.</td>
+                    <td>R$ 2,00/pdç</td>
+                    <td><button onclick="adicionarCarrinho('Sonho de Mel')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+                    
+                    </tr>
+                    <tr>
+                    
+                    <td>Pães</td>
+                    <td>Pão francês</td>
+                    <td>Pão francês tradicional</td>
+                    <td>R$ 0,65/und</td>
+                    <td><button onclick="adicionarCarrinho('Pão francês')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+
+                    </tr>
+                    <tr>
+                    
+                    <td>Pães</td>
+                    <td>Pão de açúcar</td>
+                    <td>Pão com açucar e mel.</td>
+                    <td>R$ 0,70/und</td>
+                    <td><button onclick="adicionarCarrinho('Pão de açúcar')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+                    
+                    </tr>
+                    <tr>
+                    
+                    <td>Doces</td>
+                    <td>Croissant</td>
+                    <td>Croissant tradicional com recheio de goiabada.</td>
+                    <td>R$ 4,50/pdç</td>
+                    <td><button onclick="adicionarCarrinho('Croissant')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+                    
+                    </tr>
+                    <tr>
+                    
+                    <td>Doces</td>
+                    <td>Bolo de chocolate</td>
+                    <td>Bolo de chocolate com cobertura de chocolate</td>
+                    <td>R$ 4,00/pdç</td>
+                    <td><button onclick="adicionarCarrinho('Bolo de chocolate')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+                    
+                    </tr>
+                    <tr>
+                    
+                    <td>Doces</td>
+                    <td>Torta de morango</td>
+                    <td>Torta de morango classica com pedaços de frutas vermellhas.</td>
+                    <td>R$ 5,00/pdç</td>
+                    <td><button onclick="adicionarCarrinho('Torta de morango')" class="btn-add"><i class="fa fa-cart-plus"></i>Adicionar</button></td>
+                    
+                    </tr>
+                </tbody>
+            </table>
+        <section class= "carrinho">
+        <h2>🛒 Carrinho</h2>
+        <div id="lista-carrinho"></div>
+        <h3>Total: <span id="total">R$ 0,00</span></h3>
+        
+        <button onclick="finalizarPedido()" class="btn-finalizar">
+        Finalizar Pedido
+        </button>
+
+        <div id="mensagem-pedido"></div>
+        
+        <button onclick="resetarCarrinho()" class="btn-reset">
+        Esvaziar Carrinho
+        </button>
+        </section>
+        </section>
+        
+        
+        <section id="diferenciais">
+            <h2>Diferenciais e Qualidades</h2>
+            <p>Qualidade Artesanal: Tudo é produzido no local, em pequena escala, com processos que priorizam o tempo de fermentação natural e o preparo manual.</p>
+            <p>Consistência Afetiva: Os clientes sabem que sempre encontrarão o mesmo padrão de sabor, calor humano e ambiente acolhedor.</p>
+            <p>
+                Atendimento Personalizado: Trata cada cliente como um vizinho, com cordialidade, paciência e atenção.
+            </p>
+            
+        </section>
+
+        
+        
+        <section id="horaris">
+           <h2>Horários de Funcionamento:</h2> 
+            <table>
+                <thead>
+                    <tr>
+                        <th>
+                            Dias
+                        </th>
+                        <th>
+                            Horários
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td>Segunda a Sexta:</td>
+                    <td>6h às 19h</td>
+                    </tr>
+                    <tr>
+                    <td>Sábado:</td>
+                    <td>6h às 18h</td>
+                    </tr>
+                    <tr>
+                    <td>Domingos e Feriados:</td>
+                    <td>7h às 12h</td>
+                    </tr>
+                </tbody>
+            
+            </table>
+        </section>
+        
+        
+
+        <section class="galeria">
+            <h2>Galeria:</h2>
+            <div class="imagens">
+                <img src="https://tecnicofat.github.io/qualificasp/programacao-web/padaria_pessoas_medium/1x1/6.png" alt="ambiente da padaria">
+                <img src="https://tecnicofat.github.io/qualificasp/programacao-web/padaria_pessoas_medium/1x1/10.png" alt="espaço da padaria">
+                <img src="https://tecnicofat.github.io/qualificasp/programacao-web/padaria_pessoas_small/1x1/4.png" alt="cafés expresso">
+                <img src="https://media.gettyimages.com/id/1479330210/pt/foto/artisan-baker-applying-egg-wash-on-to-pastries-in-a-small-bakery.jpg?s=612x612&w=0&k=20&c=rylRObWw6SgeRhJzeXLlG8BNY1mR-dZuSizurxTu0zs=" alt="preparação Pães">
+                <img src="https://media.gettyimages.com/id/2215008441/pt/foto/freshly-baked-bread-displayed-on-wooden-shelves-in-a-bakery-shop.jpg?s=612x612&w=0&k=20&c=acI1hoG1goEfO_v1UZwJMzRYF1QLCnMaQP9i3p-Pjg0=" alt="ambiente">
+            </div>
+        </section>
+
+        <section class="conheca">
+            <h2>Conheça nossa Padaria:</h2>
+
+            <video width="560" height="315" controls>
+                <source src="./videos/padaria.mp4">
+            </video>
+        </section>
+    </main>
+    </div>
+    <section class="depoimentos">
+    <h2>O que dizem nossos clientes</h2>
+
+    <div class="cards-depoimentos">
+        <div class="card">
+            <p>"Melhor pão da região!"</p>
+            <span>- Maria</span>
+        </div>
+
+        <div class="card">
+            <p>"Atendimento maravilhoso."</p>
+            <span>- João</span>
+        </div>
+
+        <div class="card">
+            <p>"Ambiente acolhedor e familiar."</p>
+            <span>- Carla</span>
+        </div>
+    </div>
+</section>
+    <footer class="Footer-clean">
+        <div class="footer-localizacao">
+        <section id="loc">
+            <address>
+            <h2 class="loc-h2">Nossa Localização:</h2>
+            Rua Samu Anold, n° 1023 - zona luz <br>
+            Jardim Maria liza <br>
+            São Paulo - BR <br><br>
+            <ul>
+            <li>📞 (11) 5626-6011</li>
+            <li>📱 (11) 98872-6478</li>
+            <li>📧 contato@padariasolar.com</li>
+            </ul>
+            Padaria Solar © 2026 <br>
+           
+            </address>
+        </section>
+        
+    </footer>
+    <a href="https://wa.me/5511999999999" 
+   class="whatsapp-float" 
+   target="_blank">
+   <i class="fa-brands fa-whatsapp"></i>
+</a>
+    
+<script src="./js/script.js"></script>
+    
+    
+<button class="btn-topo" onclick="voltarTopo()">⬆</button>
+    
+
+
+    
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="./css/feedback.css">
+</head>
+<body>
+
+   
+
+    <form action="">
+        <h1>Envie seu Feedback:</h1>
+        <fieldset>
+            <legend>Avalie nossa padaria</legend>
+
+            <div class="grupo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Insira seu nome" required>
+            </div>
+
+            <div class="grupo">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Insira seu email" required>
+            </div>
+
+            <div class="grupo">
+                <label for="produto">Produto ou Serviço avaliado</label>
+                <select id="produto" required>
+                    <option value="">Selecione uma opção</option>
+                    <option>🥖 Pães tradicionais</option>
+                    <option>🍰 Doces e bolos</option>
+                    <option>🥐 Salgados</option>
+                    <option>👥 Atendimento</option>
+                    <option>🏠 Ambiente</option>
+                    <option>💲 Preços</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label>Avaliação Geral</label>
+
+                <div class="radio-grupo">
+                    <label><input type="radio" name="avaliacao" required> 🌟 Excelente</label>
+                    <label><input type="radio" name="avaliacao"> 👍 Bom</label>
+                    <label><input type="radio" name="avaliacao"> 😐 Regular</label>
+                    <label><input type="radio" name="avaliacao"> 👎 Ruim</label>
+                </div>
+            </div>
+
+            <div class="grupo">
+                <label for="comentarios">Comentários</label>
+                <textarea id="comentarios"
+                          rows="4"
+                          placeholder="Insira seu comentário..."
+                          required></textarea>
+            </div>
+
+            <div class="checkbox-grupo">
+                <label>
+                    <input type="checkbox">
+                    Recomendaria para amigos?
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Autoriza publicação do depoimento?
+                </label>
+            </div>
+
+        </fieldset>
+
+        <button type="submit">Enviar Feedback</button>
+
+    </form>
+
+</body>
+</html>

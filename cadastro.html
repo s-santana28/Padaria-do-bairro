@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Padaria</title>
+    <link rel="stylesheet" href="./css/cadastro.css">
+</head>
+<body>
+    <form action="">
+    <h1>Formulário de Cadastro:</h1>
+    <fieldset>
+     
+            <legend>Dados Pessoais:</legend>
+            
+            <div class="grupo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Insira seu nome" required>
+            </div>
+            
+            <div class="grupo">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Insira seu email" required>
+            </div>
+
+            <div class="grupo">
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder= "(XX) XXXXX-XXXX"  pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" title="Formato esperado: (XX) XXXXX-XXXX" required>
+            </div>
+
+            <div class="grupo">
+            <label for="data de Nascimento">Nascimento:</label>
+            <input type="date">
+            </div> 
+    </fieldset>
+
+    <fieldset>
+
+            <legend>Endereço:</legend>
+            <div class="grupo">
+            <label for="Rua">Rua:</label>
+            <input type="text" id="rua" required>
+            </div>
+            <div class="grupo">
+            <label for="numero">Número:</label>
+            <input type="number" id="numero" required>
+            </div>
+            <div class="grupo">
+            <label for="bairro">Bairro:</label>
+            <input type="text" id="bairro" required>
+            </div>
+            <div class="grupo">
+            <label for="CEP">CEP:</label>
+            <input type="number" pattern="[0-9]{5}-[0-9]{3}" required>
+            </div>
+            
+
+
+    </fieldset>
+
+    <fieldset>
+            <legend>Preferências:</legend>
+            <div class="grupo">
+            <label for=""><input type="checkbox" name="opcão"> 🥖 Pães artesanais</label>
+            </div>
+            <div class="grupo">
+            <label for=""><input type="checkbox" name="opcão"> 🍰 Doces e bolos</label>
+            </div>
+            <div class="grupo">
+            <label for=""><input type="checkbox" name="opcão">🥐 Salgados</label>
+            </div>
+            <div class="grupo">
+            <label for=""><input type="checkbox" name="opcão">🥗 Produtos diet/light</label>
+            </div>
+            <div class="grupo">
+            <label for=""><input type="checkbox" name="opcão">🌾 Produtos integrais</label>
+            </div>
+    </fieldset>
+    <fieldset>
+            <legend>Termos</legend>
+            <div class="grupo-checkbox">
+            <label for=""><input type="checkbox" required> Aceita receber promoções por email</label>
+            </div>
+            
+            <div class="grupo-checkbox">
+            <label for=""><input type="checkbox" required> Aceita os termos de uso</label>
+            </div>
+            
+            
+    </fieldset>
+
+        <button><input type="submit"></button>
+            
+        
+    
+
+    
+    </form>
+</body>
+</html>
